@@ -7,3 +7,9 @@ crash.log
 .terraform.lock.hcl.bak
 .env
 .DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
