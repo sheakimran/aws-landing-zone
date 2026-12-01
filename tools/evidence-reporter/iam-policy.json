@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadOnlyEvidence",
+      "Effect": "Allow",
+      "Action": [
+        "sts:GetCallerIdentity",
+        "cloudtrail:DescribeTrails",
+        "cloudtrail:GetTrailStatus",
+        "config:DescribeConfigurationRecorderStatus",
+        "guardduty:ListDetectors",
+        "guardduty:GetDetector",
+        "securityhub:DescribeHub",
+        "accessanalyzer:ListAnalyzers",
+        "backup:ListBackupVaults",
+        "backup:ListBackupPlans",
+        "budgets:ViewBudget",
+        "budgets:DescribeBudgets"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

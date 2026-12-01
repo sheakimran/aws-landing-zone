@@ -1,0 +1,11 @@
+project_name              = "landing-zone"
+environment               = "dev"
+aws_region                = "us-east-1"
+vpc_cidr                  = "10.60.0.0/16"
+single_nat_gateway        = true
+enable_interface_endpoints = false
+alert_email               = "you@example.com"
+monthly_budget_usd        = 300
+cloudtrail_retention_days = 30
+log_retention_days        = 14
+enable_vault_lock         = false
